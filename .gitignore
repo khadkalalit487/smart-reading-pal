@@ -1,0 +1,66 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+venv/
+env/
+ml/
+*.conda
+*.env
+
+# Conda / Miniconda installers
+Miniconda3-*.sh
+Anaconda3-*.sh
+
+# --------------------
+# Django
+# --------------------
+*.log
+*.pot
+*.pyc
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+
+# --------------------
+# ML / Data / Pickles
+# --------------------
+.ipynb_checkpoints/
+data/
+pickles/
+*.csv
+*.tsv
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.ckpt
+*.pt
+*.pth
+
+# --------------------
+# IDE / Editor / OS
+# --------------------
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# --------------------
+# Logs / Temp files
+# --------------------
+*.log
+*.tmp
+*.swp
+
